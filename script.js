@@ -1,14 +1,28 @@
 
-function upDate(image) {
-    document.getElementById("preview").src = image.src;
+function upDate(previewPic) {
+    console.log("Image selected");
 
-    document.getElementById("preview").alt = image.alt;
+    let preview = document.getElementById("preview");
+
+    preview.style.backgroundImage = "url('" + previewPic.src + "')";
+    preview.textContent = previewPic.alt;
+    preview.setAttribute("aria-label", previewPic.alt);
 }
 
 function undo() {
-    document.getElementById("preview").src =
-    "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900";
+    let preview = document.getElementById("preview");
 
-    document.getElementById("preview").alt =
-    "Beautiful mountain landscape";
+    preview.style.backgroundImage = "none";
+    preview.textContent = "Hover over or focus on an image to display it here.";
+    preview.setAttribute("aria-label", "Image preview");
+}
+
+function addTabIndex() {
+    console.log("Page loaded - adding tabindex");
+
+    let images = document.querySelectorAll("#gallery img");
+
+    for (let i = 0; i < images.length; i++) {
+        images[i].setAttribute("tabindex", "0");
+    }
 }
