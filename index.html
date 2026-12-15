@@ -1,54 +1,67 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Interactive Photo Gallery</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
-<body>
+<body onload="addTabIndex()">
 
     <h1>Interactive Photo Gallery</h1>
 
-    <img id="preview"
-         src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
-         alt="Beautiful mountain landscape">
-
-    <div class="gallery">
-
-        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
-             alt="Mountain landscape"
-             onmouseover="upDate(this)"
-             onmouseout="undo()">
-
-        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
-             alt="Beautiful nature"
-             onmouseover="upDate(this)"
-             onmouseout="undo()">
-
-        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900"
-             alt="Lake and mountains"
-             onmouseover="upDate(this)"
-             onmouseout="undo()">
-
-        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900"
-             alt="Sunrise landscape"
-             onmouseover="upDate(this)"
-             onmouseout="undo()">
-
-        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=900"
-             alt="Green valley"
-             onmouseover="upDate(this)"
-             onmouseout="undo()">
-
-        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=900"
-             alt="Forest landscape"
-             onmouseover="upDate(this)"
-             onmouseout="undo()">
-
+    <div id="preview" role="img" aria-label="Image preview">
+        Hover over or focus on an image to display it here.
     </div>
 
-    <script src="script.js"></script>
+    <div id="gallery">
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+             alt="Beautiful green landscape with mountains"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500"
+             alt="Mountain lake surrounded by green hills"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500"
+             alt="Beautiful lake with mountains in the background"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500"
+             alt="Sunrise over a peaceful landscape"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500"
+             alt="Sunlight shining through a green forest"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=500"
+             alt="Ocean waves moving toward the beach"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+    </div>
 
 </body>
 </html>
